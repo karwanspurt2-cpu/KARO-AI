@@ -1,0 +1,9 @@
+{
+  "name": "KARO AI – Your Kurdish AI Assistant",
+  "short_name": "KARO AI",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#03091d",
+  "theme_color": "#03091d",
+  "description": "Your Kurdish AI Assistant"
+}

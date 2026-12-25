@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ku" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#03091d">
+  <meta name="description" content="KARO AI – Your Kurdish AI Assistant">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>KARO AI</title>
+</head>
+<body>
+  <div class="stars"></div>
+  <header class="topbar">
+    <button class="round" aria-label="Settings">⚙</button>
+    <div class="brand">
+      <div class="crown">♛</div>
+      <h1>KARO <span>AI</span></h1>
+      <p>Your Kurdish AI Assistant</p>
+    </div>
+    <button class="round crown-btn" aria-label="Premium">♛</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="portrait-wrap">
+        <img src="assets/assistant-portrait.jpg" alt="KARO AI assistant">
+      </div>
+      <div class="hero-content">
+        <div class="speech">
+          <div class="sound-icon">♫</div>
+          <p>سڵاو بەڕێز</p>
+          <strong>چۆن یارمەتیت بدەم؟</strong>
+          <span class="heart">❤️</span>
+        </div>
+        <div class="languages" aria-label="Language">
+          <button class="lang active" data-lang="ku">🇹🇯 کوردی</button>
+          <button class="lang" data-lang="ar">🇮🇶 عەرەبی</button>
+          <button class="lang" data-lang="en">🇬🇧 English</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="voice">
+      <div class="wave" aria-hidden="true">▂▅▃▇▅▂▆▃▇▅▂</div>
+      <button class="mic" id="mic" aria-label="Voice input">🎙</button>
+      <div class="wave" aria-hidden="true">▂▅▃▇▅▂▆▃▇▅▂</div>
+    </section>
+    <button class="talk" id="talk">🎙 &nbsp; قسه بکە <small>(دەنگی)</small></button>
+
+    <section class="features">
+      <button class="feature"><span>▧✨</span><b>دروستکردنی وێنە</b></button>
+      <button class="feature"><span>&lt;/&gt;</span><b>کۆد و پرۆگرامسازی</b></button>
+      <button class="feature"><span>文</span><b>وەرگێڕان و هەڵوێست</b></button>
+      <button class="feature"><span>◎</span><b>زانینی گشتی و هەواڵ</b></button>
+    </section>
+
+    <section class="modes">
+      <div class="mode online"><span class="wifi">◉</span><div><b>Online Mode</b><small>بە ئینتەرنێت<br>زیاتر و پێشکەوتوو</small></div><i>✓</i></div>
+      <div class="mode offline"><span class="wifi">◉</span><div><b>Offline Mode</b><small>بێ ئینتەرنێت<br>کارکردنی بنەڕەتی</small></div><i>✓</i></div>
+    </section>
+
+    <section class="chat">
+      <div class="chat-title">گفتوگۆی KARO AI <span class="live-dot"></span></div>
+      <div class="message">سڵاو بەڕێز، چۆن یارمەتیت بدەم؟ ❤️</div>
+      <div class="composer">
+        <input id="prompt" placeholder="پەیامەکەت بنووسە..." autocomplete="off">
+        <button id="send" aria-label="Send">➤</button>
+      </div>
+      <div id="reply" class="reply">ئەم وەشانە پێشکەشکارییە؛ بۆ وەڵامی ڕاستەقینەی AI پێویستە بە سێرڤەری AI پەیوەست بکرێت.</div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="selected">⌂<small>ماڵەوە</small></button>
+    <button>◷<small>مێژوو</small></button>
+    <button>★<small>دڵخوازەکان</small></button>
+    <button>♙<small>پرۆفایلی من</small></button>
+  </nav>
+  <script src="app.js"></script>
+</body>
+</html>
